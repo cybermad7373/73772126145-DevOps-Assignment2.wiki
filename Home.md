@@ -14,7 +14,7 @@
 ![](https://github.com/cybermad7373/Ansible/blob/master/screenshots/basic_items_code.png)
 ### execution
 ![](https://github.com/cybermad7373/Ansible/blob/master/screenshots/basic_items_exe.png)
-##D isplay info
+##Display info
 ### code
 ![](https://github.com/cybermad7373/Ansible/blob/master/screenshots/dis_info_code.png)
 ### execution
