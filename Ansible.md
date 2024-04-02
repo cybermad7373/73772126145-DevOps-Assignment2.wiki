@@ -20,7 +20,7 @@
 ![basic_items_exe](https://github.com/cybermad7373/73772126145-DevOps-Assignment2/blob/master/Ansible/screenshots/basic_items_exe.png)
 
 
-##Display info
+## Display info
 ### code
 ![dis_info_code](https://github.com/cybermad7373/73772126145-DevOps-Assignment2/blob/master/Ansible/screenshots/dis_info_code.png)
 ### execution
